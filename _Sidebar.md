@@ -1,1 +1,2 @@
 [Java Programming Questions](https://github.com/itsmrajesh/JavaBasics/tree/master/src/corejava/questions)
+[Java Collection Framework Questions](https://github.com/itsmrajesh/JavaBasics/tree/master/src/corejava/collectionframework)
